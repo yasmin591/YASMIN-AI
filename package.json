@@ -1,0 +1,8 @@
+{
+  "name": "yasmin-ai-v5",
+  "version": "5.0.0",
+  "private": true,
+  "description": "YASMIN AI V5 - 24/7-ready paper trading demo",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"}
+}
